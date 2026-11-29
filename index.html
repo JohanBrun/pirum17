@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pirum 17</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♫</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f6f1e7;
+      --ink: #161412;
+      --red: #a03033;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+    }
+
+    main { max-width: 1200px; margin: 0 auto; padding: clamp(40px, 8vw, 96px) clamp(16px, 4vw, 48px) 48px; }
+
+    h1 {
+      font-family: "Jost", sans-serif;
+      font-weight: 300;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-size: clamp(56px, 14vw, 112px);
+      line-height: 0.95;
+      margin: 0 0 20px;
+    }
+
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+    .buttons a {
+      font-family: "Jost", sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-weight: 500;
+      font-size: 13px;
+      color: var(--ink);
+      text-decoration: none;
+      border: 1.5px solid var(--ink);
+      padding: 12px 20px;
+      transition: background 0.2s, color 0.2s, border-color 0.2s;
+    }
+    .buttons a:hover { background: var(--red); border-color: var(--red); color: #fff; }
+
+    img { display: block; width: min(100%, 520px); height: auto; margin: 64px auto 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Pirum 17</h1>
+    <nav class="buttons">
+      <a href="jubileum/">10 års jubileum →</a>
+      <a href="ios/">IOS 2027 →</a>
+    </nav>
+    <img src="baldur.png" alt="Baldur Approves">
+  </main>
+</body>
+</html>
